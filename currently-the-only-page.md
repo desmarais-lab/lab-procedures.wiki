@@ -12,6 +12,6 @@ _Timely Communication:_ It is very rare for our work to require urgent communica
 
 I maintain a Colwiz group that can be used to access and contribute to the literature that forms the backbone of the GAiN Lab's research. Lab members should request access if they do not have it. 
 
-## Task management
+## Coordination on progress and workflow
 
 Progress on projects is recorded through the creation, discussion, and closure of issues on Github. Lab members should document the work they completed each week by Commenting on, closing, and/or creating new issues on GitHub repo at which the project(s) in which they are working are maintained. Updates for the week's work should be posted 12 business hours prior to the lab meeting (e.g.,  by 10:30am Monday for a 10:30am Tuesday lab meeting). We can use time in the lab meeting to discuss anything that cannot be effectively engaged through asynchronous discussion on GitHub. 
